@@ -3,7 +3,6 @@
 I'm a Computer Science student at the **University of Florida**, passionate about software development, cybersecurity, and automation. 
 
 ### 🚀 What I'm Up To
-- 🌱 I’m currently diving into Engineering Statistics and Discrete Structures.
 
 ### 🛠️ Tech Stack
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
